@@ -1,0 +1,169 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Home | Royal Taste Restaurant</title>
+
+    <link rel="stylesheet" href="css/style.css">
+    <script src="js/script.js" defer></script>
+</head>
+
+<body>
+
+    <!-- This part shows the restaurant name and the links used to move around the website -->
+    <header class="site-header">
+
+        <h2 class="logo">Royal <span>Taste</span></h2>
+
+        <button class="menu-toggle" aria-label="Open navigation">
+            ☰
+        </button>
+
+        <nav class="main-nav">
+            <a href="index.html" class="active">Home</a>
+            <a href="about.html">About Us</a>
+            <a href="menu.html">Menu</a>
+            <a href="contact.html">Contact Us</a>
+        </nav>
+
+    </header>
+
+
+    <!-- Main Section -->
+    <main>
+
+        <!-- This part welcomes visitors and tells them about our restaurant -->
+        <section class="hero">
+
+            <div class="hero-content">
+
+                <h1>Good Food.<br>Great Moments.</h1>
+
+                <p>
+                    Welcome to Royal Taste Restaurant.
+                    Enjoy delicious meals, friendly service
+                    and a wonderful dining experience.
+                </p>
+
+                <a href="menu.html" class="btn" >
+                    Explore Our Menu
+                </a>
+
+            </div>
+
+        </section>
+
+
+        <!-- This part introduces our restaurant tells visitors about the food and services we offer -->
+        <section class="intro">
+
+            <h2>Welcome to Royal Taste Restaurant</h2>
+
+            <p>
+                We offer delicious meals prepared with care.
+                Our restaurant provides a comfortable
+                environment where customers can enjoy
+                quality food and excellent services.
+            </p>
+
+            <a href="about.html" class="btn">
+                Learn More
+            </a>
+
+        </section>
+
+
+        <!-- This part shows the popular meals sold by the restaurant -->
+        <section class="popular">
+
+            <h2>Our Popular Meals</h2>
+
+            <div class="food-container">
+
+                <div class="food-card">
+
+                    <img src="images/Grilled.Chicken.jpeg" alt="Grilled Chicken">
+
+                    <h3>Grilled Chicken</h3>
+
+                    <p>Delicious and freshly prepared chicken.</p>
+
+                    <h4>UGX 25,000</h4>
+
+                    <button onclick="showOrder('Grilled Chicken')">
+                        Choose Meal
+                    </button>
+
+                </div>
+
+
+                <div class="food-card">
+
+                    <img src="images/beef.pilau.jpeg" alt="Beef Pilau">
+
+                    <h3>Beef Pilau</h3>
+
+                    <p>Tasty rice prepared with beef and spices.</p>
+
+                    <h4>UGX 18,000</h4>
+
+                    <button onclick="showOrder('Beef Pilau')">
+                        Choose Meal
+                    </button>
+
+                </div>
+
+
+                <div class="food-card">
+
+                    <img src="images/Beef.Burger.jpeg" alt="Beef Burger">
+
+                    <h3>Beef Burger</h3>
+
+                    <p>A delicious burger with fresh vegetables.</p>
+
+                    <h4>UGX 15,000</h4>
+
+                    <button onclick="showOrder('Beef Burger')">
+                        Choose Meal
+                    </button>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- This part encourages customers to visit the restaurant or contact us for more information -->
+        <section class="contact-section">
+
+            <h2>Ready for a Delicious Meal?</h2>
+
+            <p>Visit Royal Taste Restaurant today!</p>
+
+            <a href="contact.html" class="btn">
+                Contact Us
+            </a>
+
+        </section>
+
+    </main>
+
+
+    <!-- This part the restaurant's copyright information -->
+    <footer>
+
+        <p>
+            &copy; <span class="year"></span>
+            Royal Taste Restaurant.
+            All Rights Reserved.
+        </p>
+
+    </footer>
+
+</body>
+</html>
